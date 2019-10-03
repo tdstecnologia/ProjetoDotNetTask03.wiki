@@ -7,6 +7,11 @@ git pull --rebase
 git checkout -b task-x
 ```
 
+Padrão de commit
+```
+git commit -m"[task-x] - Título da task"
+```
+
 Após a conclusão da task
 ```
 git checkout develop 
